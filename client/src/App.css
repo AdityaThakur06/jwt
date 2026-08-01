@@ -1,0 +1,10 @@
+.app {
+  min-height: 100vh;
+  background: #f4f5fa;
+  display: flex;
+  flex-direction: column;
+}
+
+.app__content {
+  flex: 1;
+}

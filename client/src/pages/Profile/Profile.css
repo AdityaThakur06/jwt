@@ -1,0 +1,42 @@
+.profile-page {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+
+.profile-page__error {
+  color: #d63031;
+  font-weight: 600;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.profile-card__row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f2f6;
+}
+
+.profile-card__row:last-child {
+  border-bottom: none;
+}
+
+.profile-card__label {
+  font-weight: 600;
+  color: #636e72;
+}
+
+.profile-card__role {
+  background: #f0eeff;
+  color: #6c5ce7;
+  padding: 2px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}

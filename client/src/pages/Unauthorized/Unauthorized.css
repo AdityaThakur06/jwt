@@ -1,0 +1,22 @@
+.unauthorized-page {
+  max-width: 500px;
+  margin: 80px auto;
+  text-align: center;
+  padding: 0 24px;
+}
+
+.unauthorized-page h1 {
+  color: #d63031;
+  margin-bottom: 12px;
+}
+
+.unauthorized-page p {
+  color: #636e72;
+  margin-bottom: 20px;
+}
+
+.unauthorized-page a {
+  color: #6c5ce7;
+  font-weight: 700;
+  text-decoration: none;
+}
